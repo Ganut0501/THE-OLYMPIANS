@@ -3,7 +3,7 @@ export const Section = () => {
     <div>
       {" "}
       <div
-        className="flex
+        className="flex justify-between
     "
       >
         {" "}
@@ -25,7 +25,7 @@ export const Section = () => {
         </div>
         <div>
           <img
-            src="https://i.pinimg.com/736x/45/ab/be/45abbef945b56be6bbcc1d3fd93b372f.jpg"
+            src="https://i.pinimg.com/736x/2c/5e/5c/2c5e5cfd9a31102fd724176665ee5373.jpg"
             alt=""
           />
         </div>

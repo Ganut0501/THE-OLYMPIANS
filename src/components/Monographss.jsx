@@ -1,6 +1,6 @@
 export const Monographs = (props) => {
   return (
-    <div className="w-80">
+    <div className="w-80  justify-around">
       <div>
         <img src={props.url} alt="" />
       </div>
